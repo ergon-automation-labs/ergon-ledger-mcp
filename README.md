@@ -2,9 +2,22 @@
 
 **Stop your AI from repeating the same mistakes.**
 
+<div align="center">
+  <img src="assets/hero-banner.gif" alt="Ergon Ledger Hero Banner" width="100%">
+</div>
+
 The **Ergon Ledger MCP** is a cognitive guardrail system that gives your AI agents a persistent, project-specific memory of "Wrong Turns" (traps) and "Truths" (verified paths).
 
 Instead of fighting the same hallucinations across every new session, the Ledger allows you to leave "breadcrumbs" that your AI can query in real-time, ensuring it learns from every mistake and follows the correct architectural path.
+
+---
+
+## 📖 The Journey from Friction to Flow
+
+| 1. The Trap | 2. The Mark | 3. The Map | 4. The Pivot |
+| :---: | :---: | :---: | :---: |
+| ![Panel 1](assets/panel1.png) | ![Panel 2](assets/panel2.png) | ![Panel 3](assets/panel3.png) | ![Panel 4](assets/panel4.png) |
+| *Session 1: Confident failure.* | *The human logs the lesson.* | *A map of project wisdom.* | *Session 10: Instant reliability.* |
 
 ---
 
@@ -41,6 +54,10 @@ curl -sSL https://raw.githubusercontent.com/ergon-automation-labs/ergon-ledger-m
 ---
 
 ## 🛠️ How it Works
+
+<div align="center">
+  <img src="assets/mcp-demo.gif" alt="MCP Interface Showcase" width="80%">
+</div>
 
 ### 1. Recording a Lesson
 When you catch an AI making a mistake, log it:
