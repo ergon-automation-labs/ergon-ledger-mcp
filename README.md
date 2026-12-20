@@ -3,7 +3,7 @@
 **Stop your AI from repeating the same mistakes.**
 
 <div align="center">
-  <img src="assets/hero-banner.gif" alt="Ergon Ledger Hero Banner" width="100%">
+  <img src="assets/hero-banner.png" alt="Ergon Ledger Hero Banner" width="100%">
 </div>
 
 The **Ergon Ledger MCP** is a cognitive guardrail system that gives your AI agents a persistent, project-specific memory of "Wrong Turns" (traps) and "Truths" (verified paths).
